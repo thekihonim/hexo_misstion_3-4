@@ -1,0 +1,85 @@
+/* 產品圖片 */
+.product-row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -4px;
+}
+
+.product-col {
+  width: calc(100% / 12 * 6);
+  padding: 0 4px;
+}
+
+@media (max-width: 767px) {
+  .product-col {
+    width: 100%;
+    padding: 0;
+  }
+}
+
+/* 產品描述 */
+.del-price {
+  font-size: 14px;
+  font-weight: 400;
+  color: $color-neutral-500;
+  padding-left: 8px;
+}
+
+/* 產品顏色 */
+.product-color {
+  width: 64px;
+  text-align: center;
+  color: $color-neutral-600;
+}
+
+/* 產品尺寸 */
+.btn-product-size {
+  border: 1px solid $color-neutral-300;
+  width: 160px;
+}
+
+.btn-product-size.active,
+.btn-product-size:not(:disabled):hover {
+  border: 1px solid $color-neutral-900;
+}
+
+/* 收藏/預約 */
+.product-action {
+  display: flex;
+  gap: 8px;
+}
+
+.product-action .btn {
+  width: 50%;
+}
+
+.product-action .bi {
+  padding-right: 8px;
+}
+
+.product-info-title {
+  font-weight: 500;
+}
+
+.product-info-item p {
+  color: $color-neutral-600;
+}
+
+.product-info-item {
+  border-bottom: 1px solid $color-neutral-300;
+}
+
+@media (max-width: 767px) {
+  .product-action {
+    .btn {
+      flex-grow: 1;
+    }
+    .btn-light {
+      border: none;
+      max-width: 48px;
+      max-height: 48px;
+      order: 2;
+    }
+  }
+
+}
